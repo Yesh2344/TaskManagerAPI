@@ -54,3 +54,5 @@ A production-ready task management API with authentication, built with modern C+
 [![Build Status](https://ci.example.com/TaskManagerAPI/badge.svg)](https://ci.example.com/TaskManagerAPI/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Code Quality](https://img.shields.io/badge/Code%20Quality-A-green.svg)](https://code.example.com/TaskManagerAPI/quality)
+
+Additional details added.
