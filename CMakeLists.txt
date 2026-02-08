@@ -13,3 +13,4 @@ add_executable(${PROJECT_NAME} main.cpp utils.cpp config.cpp task.cpp auth.cpp l
 target_link_libraries(${PROJECT_NAME} nlohmann_json::nlohmann_json cpp-httplib::cpp-httplib spdlog::spdlog)
 
 target_include_directories(${PROJECT_NAME} PUBLIC ${nlohmann_json_INCLUDE_DIRS} ${cpp-httplib_INCLUDE_DIRS} ${spdlog_INCLUDE_DIRS})
+# Updated dependencies
